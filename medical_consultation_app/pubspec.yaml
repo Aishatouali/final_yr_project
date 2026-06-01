@@ -1,0 +1,27 @@
+﻿name: medical_consultation_app
+
+description: A medical consultation Flutter application with Firebase integration.
+
+publish_to: 'none'
+
+version: 0.1.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+  firebase_core: ^2.22.0
+  firebase_auth: ^4.9.0
+  cloud_firestore: ^4.11.0
+  provider: ^6.1.8
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
